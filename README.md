@@ -43,7 +43,7 @@ Also on [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Mot_Dang
 
 Drawings and data: [CC BY 4.0](LICENSE), credit **"NaN · Mot Dang (motdang.net)"**. Code (`map-doodles.js`): MIT. World outline: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 
-Drawn as SVG code by Claude (Anthropic) for Mot Dang, October 2026.
+Drawn as SVG code for Mot Dang using Claude, October 2026.
 
 ## ภาษาไทย
 
