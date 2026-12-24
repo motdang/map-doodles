@@ -10,5 +10,5 @@ authors:
 license: CC-BY-4.0
 url: "https://motdang.net/sites/map-doodles/"
 repository-code: "https://github.com/NaNoBotCo/map-doodles"
-abstract: "250 SVG map marks: 115 landmarks drawn as themselves and 135 kinds of place, each with English and Thai names, OpenStreetMap tags or Wikidata ids and coordinates. Drawn as SVG code by Claude (Anthropic) for Mot Dang."
+abstract: "250 SVG map marks: 115 landmarks drawn as themselves and 135 kinds of place, each with English and Thai names, OpenStreetMap tags or Wikidata ids and coordinates. Drawn as SVG code for Mot Dang using Claude."
 keywords: [map icons, map markers, SVG, landmarks, OpenStreetMap, Wikidata, illustrated map, Thailand, Chiang Mai]
